@@ -1,0 +1,49 @@
+# TermBridge Configuration
+
+# World settings
+worlds:
+  default_map: "chronon"        # The default map to use for duels
+
+# Game mechanics settings
+gameplay:
+  cage-countdown-seconds: 5      # Seconds before cages open (default: 5)
+  spawn_protection_ms: 2000       # Your existing spawn protection
+  score_cooldown_ms: 2000         # Your existing score cooldown
+  game_duration_minutes: 15       # Your existing game duration
+
+party:
+  max-size: 20                    # Maximum players per party
+  invite-timeout: 60               # Seconds before party invites expire
+  allow-friendly-fire: false      # Whether party members can damage each other in games
+  chat-prefix: "&3[Party] "       # Prefix for party chat messages
+
+duel:
+  request-timeout: 30              # Seconds before duel requests expire
+  preparation-time: 5              # Countdown seconds before duel starts
+  max-total-players: 40            # Maximum total players in a party vs party duel
+
+# Messages and sounds
+messages:
+  prefix: "&7[&bTermBridge&7] "
+  duel_request_sent: "&aYou have challenged &e%player% &ato a duel on map '&6%map%&a'!"
+  duel_request_received: "&e%player% &ahas challenged you to a duel on map '&6%map%&a'!"
+  duel_accepted: "&aDuel accepted! Preparing game..."
+  duel_starting: "&eGame starting in &6%time%&e..."
+  game_started: "&aGame has started!"
+  player_scored: "&e%player% &7(%team_color%%team_name%&7) scored a point! %team_color%%team_name% &7now has &e%team_score% &7points."
+  player_death: "&e%player% &7(%team_color%%team_name%&7) died!"
+  bow_hit: "&e%target% &7is now at &c%health% &7HP!"
+  game_won: "&a%player% has won the duel!"
+  game_forfeit: "&c%player% has forfeited the duel!"
+
+  # Title messages
+  score_title: "%player% scored!"
+  win_title: "%team_color%%team_name% &fteam wins!"
+
+# Debug settings
+debug:
+  scoring: false               # Enable detailed scoring debug messages in-game
+  regions: false               # Log goal region coordinates
+  cage_spawn: false            # Log cage spawn locations
+  blocks: false                # Log player block placements and breaks
+  void: false                  # Debug void death threshold

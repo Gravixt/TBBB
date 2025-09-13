@@ -1,0 +1,57 @@
+name: TermBridge
+version: '${project.version}'
+main: me.term4.termbridgev2.TermBridgeV2
+api-version: 1.8.8
+authors: [ Term4 ]
+description: A "The Bridge" minigame plugin for duels
+
+commands:
+  bridge:
+    description: Create or edit bridge maps
+    usage: /bridge create <mapName> OR /bridge edit <mapName> OR /bridge list
+    permission: termbridge.admin
+
+  duel:
+    description: Play The Bridge duels
+    usage: /duel <player> [mapName] OR /duel accept OR /duel decline
+    aliases: [d]
+
+  party:
+    description: Party management commands
+    usage: /<command> [create|invite|accept|decline|leave|list|kick|promote|disband|chat]
+    aliases: [p]
+
+  cagetemplate:
+    description: Manage cage templates for bridge maps
+    usage: /cagetemplate <create|list|delete|preview|finalize|cancel> [args]
+    aliases: [ct]
+    permission: termbridge.admin
+
+  kit:
+    description: Customize your kit layout
+    usage: /kit [edit|save|reset|help]
+    permission: termbridge.kit
+    aliases: [ kitlayout ]
+
+  cage:
+    description: View and select cage templates for your games
+    usage: /cage list OR /cage preview <template> OR /cage select <template> OR /cage exit OR /cage current
+    permission: termbridge.kit
+
+  ff:
+    description: Forfeit the current game
+    usage: /ff
+    aliases: [forfeit, surrender]
+
+permissions:
+  termbridge.duel:
+    description: Allows players to use duel commands
+    default: true
+
+  termbridge.admin:
+    description: Allows players to edit bridge maps and use admin commands
+    default: op
+
+  termbridge.kit:
+    description: Allows players to customize their kit & cage layout
+    default: true
